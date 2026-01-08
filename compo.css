@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', Verdana, sans-serif;
+}
+
+
+
+body{
+    background-color: lightgray;
+
+}
+
+ 
+.div1{
+
+    width: 40%;
+    height: 100vh;
+    background: linear-gradient(135deg,green,rgb(216, 206, 206));
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 40px;
+    text-align: center;
+
+}
+small{
+    color: rgb(48, 45, 45);
+    display: block;
+    margin-bottom: 20px;
+}
+h3{
+    font-size: 55%;
+    padding: 15%;
+}
+h2{
+    font-size: 200%;
+    padding: 25%;
+    margin-top: 4%;
+}
+.button{
+    background: transparent;
+    border: 2px solid white;
+    padding: 12px 25px;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.div2{
+    width: 60%;
+    padding: 60px;
+    text-align: center;
+}
+.reseaux{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+.reseaux span{
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    border: 1px solid gray;
+    border-radius: 50%; 
+    display: flex;  
+    justify-content: center;    
+    align-items: center;    
+
+}
+.form input{
+    width: 100%;
+    padding: 12px ;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: lightgray;
+}
+.button2{
+
+        background: lightgreen;
+        border: none
+        padding: 12px ;
+        color: white;
+        border-radius: 30px;
+        cursor: pointer;
+        font-weight: 600;
+     }
+.uno{
+    width: 850px;
+    height: 500px;
+    display: flex;
+    box-shadow: 0 20px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    color: green;
+    margin-bottom: 20px;
+}
+.secondo{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+}
